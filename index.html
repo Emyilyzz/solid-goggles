@@ -1,0 +1,1036 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Tracker">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#EDF1F6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0D1322" media="(prefers-color-scheme: dark)">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<title>Tracker</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Unbounded:wght@700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #EDF1F6; --surface: #FFFFFF; --surface-2: #F5F7FA; --ink: #16213A; --muted: #5B6880; --line: #D6DCE6;
+    --accent: #1D8560; --on-accent: #FFFFFF;
+    color-scheme: light dark;
+    box-sizing: border-box;
+    padding-top: env(safe-area-inset-top, 0px);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { --bg: #0D1322; --surface: #172036; --surface-2: #111A2D; --ink: #E9EEF6; --muted: #97A3B8; --line: #29344F; }
+  }
+  :root[data-theme="dark"] { --bg: #0D1322; --surface: #172036; --surface-2: #111A2D; --ink: #E9EEF6; --muted: #97A3B8; --line: #29344F; }
+  html { height: 100%; scroll-padding-top: env(safe-area-inset-top, 0px); }
+  *, *::before, *::after { box-sizing: inherit; }
+  body {
+    margin: 0; min-height: 100%; background: var(--bg); color: var(--ink);
+    font-family: "Figtree", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.45; -webkit-font-smoothing: antialiased; -webkit-tap-highlight-color: transparent;
+  }
+  [hidden] { display: none !important; }
+  button, input { font: inherit; color: inherit; }
+  :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  .display { font-family: "Unbounded", "Arial Black", system-ui, sans-serif; }
+
+  main { max-width: 460px; margin: 0 auto; padding: 16px 20px 32px; display: flex; flex-direction: column; gap: 18px; }
+
+  .top { display: flex; align-items: center; justify-content: space-between; }
+  h1 { margin: 0; font-family: "Unbounded", "Arial Black", system-ui, sans-serif; font-weight: 800; font-size: 1.5rem; letter-spacing: -0.015em; line-height: 1.1; }
+  .icon-btn {
+    width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--line); background: var(--surface);
+    display: grid; place-items: center; cursor: pointer; padding: 0;
+  }
+  .icon-btn svg { width: 20px; height: 20px; stroke: var(--ink); stroke-width: 2.4; stroke-linecap: round; fill: none; }
+
+  .tip { display: flex; gap: 12px; align-items: flex-start; padding: 12px 14px; border-radius: 14px; background: var(--surface); border: 1px solid var(--line); font-size: .9375rem; }
+  .tip p { margin: 0; flex: 1; }
+  .tip button { flex: none; border: 0; background: none; font-weight: 700; color: var(--accent); padding: 2px 0; cursor: pointer; }
+
+  .chips { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; margin: 0 -20px; padding: 2px 20px; }
+  .chips::-webkit-scrollbar { display: none; }
+  .chip {
+    flex: none; display: flex; align-items: center; gap: 8px; min-height: 42px; padding: 0 16px;
+    border-radius: 999px; border: 1px solid var(--line); background: var(--surface); font-weight: 600; cursor: pointer;
+    transition: background-color .2s ease, color .2s ease, border-color .2s ease;
+  }
+  .chip .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--c); }
+  .chip[aria-pressed="true"] { background: var(--c); border-color: var(--c); color: var(--on); }
+  .chip[aria-pressed="true"] .dot { background: var(--on); }
+  .chip.add { color: var(--muted); border-style: dashed; }
+
+  /* Compass */
+  .dial { position: relative; width: min(86vw, 340px); aspect-ratio: 1; margin: 0 auto; }
+  .dial svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; overflow: visible; pointer-events: none; }
+  .ring, .needle { transform-origin: 50% 50%; transition: transform .08s linear; }
+  .bezel { fill: var(--surface); stroke: var(--line); stroke-width: 1.5; }
+  .inner { fill: var(--surface-2); stroke: var(--line); stroke-width: 1; }
+  .tick { stroke: var(--muted); stroke-width: 1.4; stroke-linecap: round; opacity: .45; }
+  .tick.major { stroke-width: 2.4; opacity: .85; }
+  .card-pt { font-family: "Figtree", system-ui, sans-serif; font-weight: 700; font-size: 17px; fill: var(--muted); text-anchor: middle; dominant-baseline: central; }
+  .card-pt.north { fill: var(--accent); font-size: 19px; }
+  .deg { font-family: "Figtree", system-ui, sans-serif; font-size: 9.5px; font-weight: 600; fill: var(--muted); text-anchor: middle; dominant-baseline: central; opacity: .8; }
+  .lubber { fill: var(--ink); }
+  .needle .front { fill: var(--accent); }
+  .needle .back { fill: var(--line); }
+  .needle .hub { fill: var(--surface); stroke: var(--ink); stroke-width: 3; }
+  .needle .unc { fill: none; stroke: var(--accent); stroke-width: 7; stroke-linecap: round; opacity: .28; }
+  .needle.off { opacity: 0; }
+  .start {
+    position: absolute; inset: 33%; z-index: 2; border: 0; border-radius: 50%; background: var(--accent); color: var(--on-accent);
+    font-family: "Unbounded", "Arial Black", system-ui, sans-serif; font-weight: 800; font-size: 1.1rem; cursor: pointer;
+    box-shadow: 0 0 0 8px color-mix(in srgb, var(--accent) 18%, transparent);
+  }
+  .here { position: absolute; inset: 0; display: grid; place-items: center; font-family: "Unbounded", "Arial Black", system-ui, sans-serif; font-weight: 800; font-size: 1.6rem; color: var(--accent); }
+
+  .seg { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; padding: 4px; background: var(--surface); border: 1px solid var(--line); border-radius: 999px; }
+  .seg button { min-height: 40px; border: 0; border-radius: 999px; background: transparent; color: var(--muted); font-weight: 600; font-size: .9375rem; cursor: pointer; }
+  .seg button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+
+  .readout { text-align: center; display: flex; flex-direction: column; align-items: center; gap: 4px; }
+  .dist-row { display: flex; align-items: baseline; gap: 6px; }
+  .dist { font-family: "Unbounded", "Arial Black", system-ui, sans-serif; font-weight: 800; font-size: clamp(2.5rem, 13vw, 3.4rem); line-height: 1.05; font-variant-numeric: tabular-nums; letter-spacing: -0.02em; }
+  .unit { font-weight: 700; font-size: 1.1rem; color: var(--muted); }
+  .dir { font-weight: 700; font-size: 1.0625rem; }
+  .detail { color: var(--muted); font-size: .9375rem; max-width: 36ch; }
+
+  /* Place card */
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 20px; overflow: hidden; }
+  .sat { position: relative; height: 230px; overflow: hidden; background: linear-gradient(160deg, #2A3B5C, #121B30); touch-action: none; }
+  .tiles { position: absolute; inset: 0; transition: filter 1.2s ease; }
+  .tiles img { position: absolute; width: 256px; height: 256px; max-width: none; user-select: none; -webkit-user-drag: none; pointer-events: none; }
+  .shade { position: absolute; inset: 0; pointer-events: none; transition: opacity 1.2s ease; opacity: 0; }
+  .shade.warm { background: linear-gradient(to top, rgba(255,122,40,.6), rgba(255,170,90,.28) 55%, rgba(255,214,150,.05)); mix-blend-mode: soft-light; }
+  .shade.dusk { background: linear-gradient(to bottom, rgba(64,52,150,.6), rgba(236,110,120,.35)); }
+  .shade.night { background: linear-gradient(to bottom, rgba(5,10,36,.88), rgba(14,24,66,.55)); }
+  .stars {
+    position: absolute; left: 0; right: 0; top: 0; height: 55%; pointer-events: none; opacity: 0; transition: opacity 1.2s ease;
+    background-image:
+      radial-gradient(1.2px 1.2px at 8% 22%, #fff 60%, transparent 61%), radial-gradient(1px 1px at 19% 64%, #fff 60%, transparent 61%),
+      radial-gradient(1.4px 1.4px at 31% 12%, #fff 60%, transparent 61%), radial-gradient(1px 1px at 43% 40%, #fff 60%, transparent 61%),
+      radial-gradient(1.2px 1.2px at 57% 18%, #fff 60%, transparent 61%), radial-gradient(1px 1px at 66% 58%, #fff 60%, transparent 61%),
+      radial-gradient(1.5px 1.5px at 78% 28%, #fff 60%, transparent 61%), radial-gradient(1px 1px at 89% 10%, #fff 60%, transparent 61%),
+      radial-gradient(1px 1px at 94% 52%, #fff 60%, transparent 61%), radial-gradient(1.2px 1.2px at 3% 46%, #fff 60%, transparent 61%);
+  }
+  .legible { position: absolute; inset: 0 0 auto 0; height: 70px; background: linear-gradient(to bottom, rgba(0,0,0,.5), transparent); pointer-events: none; }
+  .pin { position: absolute; left: 50%; top: 50%; width: 18px; height: 18px; margin: -9px 0 0 -9px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 3px #fff, 0 2px 10px rgba(0,0,0,.5); }
+  .pin::after { content: ""; position: absolute; inset: -3px; border-radius: 50%; border: 2px solid #fff; animation: ping 2.4s ease-out infinite; }
+  @keyframes ping { from { transform: scale(1); opacity: .9; } to { transform: scale(3.2); opacity: 0; } }
+  .sat-top { position: absolute; left: 14px; right: 14px; top: 12px; display: flex; justify-content: space-between; align-items: baseline; gap: 10px; color: #fff; text-shadow: 0 1px 3px rgba(0,0,0,.6); }
+  .sat-titles { display: flex; flex-direction: column; min-width: 0; }
+  .sat-addr { font-size: .8125rem; opacity: .9; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .search-row { display: flex; gap: 8px; }
+  .search-row input { flex: 1; min-width: 0; min-height: 46px; padding: 0 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface-2); font-size: 1rem; font-weight: 400; -webkit-appearance: none; appearance: none; }
+  .results { display: flex; flex-direction: column; border-radius: 12px; overflow: hidden; border: 1px solid var(--line); }
+  .results:empty { display: none; }
+  .result { text-align: left; border: 0; border-bottom: 1px solid var(--line); background: var(--surface); padding: 10px 12px; cursor: pointer; display: flex; flex-direction: column; gap: 2px; }
+  .result:last-child { border-bottom: 0; }
+  .result b { font-weight: 700; }
+  .result span { font-size: .85rem; color: var(--muted); font-weight: 400; overflow: hidden; text-overflow: ellipsis; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+  .picked { padding: 10px 12px; border-radius: 12px; background: var(--surface-2); border: 1px solid var(--accent); font-weight: 400; font-size: .9rem; }
+  .picked b { display: block; font-weight: 700; font-size: .9375rem; }
+  .sat-name { font-weight: 700; font-size: 1.0625rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .sat-time { font-family: "Unbounded", "Arial Black", system-ui, sans-serif; font-weight: 700; font-size: 1rem; font-variant-numeric: tabular-nums; flex: none; }
+  .zoom { position: absolute; right: 10px; bottom: 10px; display: flex; flex-direction: column; gap: 6px; }
+  .zoom button { width: 36px; height: 36px; border-radius: 10px; border: 0; background: rgba(10,16,32,.55); color: #fff; font-size: 1.25rem; font-weight: 700; line-height: 1; cursor: pointer; -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+  .credit { position: absolute; left: 10px; bottom: 8px; font-size: 10px; color: rgba(255,255,255,.8); text-shadow: 0 1px 2px rgba(0,0,0,.7); }
+
+  .card-body { padding: 14px 16px 14px; display: grid; grid-template-columns: auto 1fr; column-gap: 14px; row-gap: 2px; align-items: center; }
+  .temp { grid-row: span 2; font-family: "Unbounded", "Arial Black", system-ui, sans-serif; font-weight: 800; font-size: 2.3rem; line-height: 1; font-variant-numeric: tabular-nums; }
+  .cond { font-weight: 700; }
+  .meta { color: var(--muted); font-size: .9rem; }
+  .card-foot { grid-column: 1 / -1; display: flex; justify-content: space-between; align-items: center; gap: 12px; border-top: 1px solid var(--line); margin-top: 12px; padding-top: 10px; font-size: .9rem; color: var(--muted); }
+  .text-btn { border: 0; background: none; padding: 6px 2px; font-weight: 700; color: var(--accent); cursor: pointer; flex: none; }
+
+  .notes { display: flex; flex-direction: column; gap: 6px; text-align: center; font-size: .85rem; color: var(--muted); }
+  .notes p { margin: 0; }
+  .notes .calib { color: var(--ink); font-weight: 600; }
+  .notes a { color: inherit; }
+
+  /* Edit sheet */
+  .sheet-wrap { position: fixed; inset: 0; z-index: 20; background: rgba(8,12,26,.5); display: flex; align-items: flex-end; justify-content: center; }
+  .sheet {
+    width: 100%; max-width: 480px; max-height: 92%; overflow: auto; background: var(--surface);
+    border-radius: 22px 22px 0 0; padding: 20px 20px calc(22px + env(safe-area-inset-bottom, 0px));
+    display: flex; flex-direction: column; gap: 16px;
+  }
+  .sheet h2 { margin: 0; font-size: 1.25rem; font-family: "Unbounded", "Arial Black", system-ui, sans-serif; font-weight: 700; }
+  .sheet p { margin: 0; color: var(--muted); font-size: .9375rem; }
+  .field { display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: .9375rem; }
+  .field input[type="text"] { min-height: 46px; padding: 0 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface-2); font-size: 1rem; font-weight: 400; }
+  .swatches { display: flex; flex-wrap: wrap; gap: 10px; }
+  .sw { width: 38px; height: 38px; border-radius: 50%; border: 3px solid transparent; background: var(--c); background-clip: padding-box; box-shadow: inset 0 0 0 2px var(--surface); cursor: pointer; padding: 0; }
+  .sw[aria-pressed="true"] { border-color: var(--ink); }
+  .custom { position: relative; width: 38px; height: 38px; border-radius: 50%; overflow: hidden; border: 3px solid transparent; background: conic-gradient(#f03e3e, #f59f00, #37b24d, #1c7ed6, #7048e8, #f03e3e); }
+  .custom[data-on="true"] { border-color: var(--ink); }
+  .custom input { position: absolute; inset: -8px; width: 60px; height: 60px; opacity: 0; cursor: pointer; }
+  .btn { min-height: 48px; padding: 0 16px; border-radius: 12px; border: 1px solid var(--line); background: var(--surface-2); font-weight: 700; cursor: pointer; }
+  .btn.primary { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+  .btn.danger { color: #C92A2A; }
+  .row { display: flex; gap: 10px; }
+  .row .btn { flex: 1; }
+  .msg { font-size: .9375rem; font-weight: 600; min-height: 1.3em; }
+  .msg.bad { color: #C92A2A; }
+
+  @media (prefers-reduced-motion: reduce) {
+    .ring, .needle, .tiles, .shade, .stars, .chip { transition: none; }
+    .pin::after { animation: none; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <div class="top">
+    <h1>Tracker</h1>
+    <button type="button" class="icon-btn" id="addBtn" aria-label="Add a place"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
+  </div>
+
+  <div class="tip" id="installTip" hidden>
+    <p>To put Tracker on your Home Screen, open this page in <b>Safari</b>, tap <b>Share</b> (on newer iPhones it's inside the <b>⋯</b> button), then <b>Add to Home Screen</b>.</p>
+    <button type="button" id="tipClose">Got it</button>
+  </div>
+
+  <nav class="chips" id="chips" aria-label="Places"></nav>
+
+  <div class="dial">
+    <svg viewBox="0 0 300 300" aria-hidden="true">
+      <g class="ring" id="ring">
+        <circle class="bezel" cx="150" cy="150" r="138"></circle>
+        <g id="ticks"></g>
+        <circle class="inner" cx="150" cy="150" r="100"></circle>
+      </g>
+      <path class="lubber" d="M150 13 L143 1 L157 1 Z"></path>
+    </svg>
+    <svg viewBox="0 0 300 300" class="needle off" id="needle" aria-hidden="true">
+      <path class="unc" id="unc" d=""></path>
+      <path class="back" d="M150 150 L161 150 L150 222 L139 150 Z"></path>
+      <path class="front" d="M150 62 L163 150 L137 150 Z"></path>
+      <circle class="hub" cx="150" cy="150" r="9"></circle>
+    </svg>
+    <div class="here" id="here" hidden>Here</div>
+    <button type="button" class="start" id="start">Start</button>
+  </div>
+
+  <div class="seg" role="group" aria-label="Line type">
+    <button type="button" data-mode="curve" aria-pressed="true">Along the Earth</button>
+    <button type="button" data-mode="straight" aria-pressed="false">Straight line</button>
+  </div>
+
+  <div class="readout">
+    <div class="dist-row"><span class="dist" id="dist">—</span><span class="unit" id="unit"></span></div>
+    <div class="dir" id="dir">Tap Start to point the way</div>
+    <div class="detail" id="detail"></div>
+  </div>
+
+  <section class="card" id="card" aria-label="About this place">
+    <div class="sat" id="sat">
+      <div class="tiles" id="tiles"></div>
+      <div class="shade warm" id="shWarm"></div>
+      <div class="shade dusk" id="shDusk"></div>
+      <div class="shade night" id="shNight"></div>
+      <div class="stars" id="stars"></div>
+      <div class="legible"></div>
+      <div class="pin"></div>
+      <div class="sat-top"><span class="sat-titles"><span class="sat-name" id="satName"></span><span class="sat-addr" id="satAddr"></span></span><span class="sat-time" id="satTime"></span></div>
+      <div class="zoom">
+        <button type="button" id="zoomIn" aria-label="Zoom in">+</button>
+        <button type="button" id="zoomOut" aria-label="Zoom out">−</button>
+      </div>
+      <span class="credit">Sentinel-2 cloudless 2020 by EOX</span>
+    </div>
+    <div class="card-body">
+      <div class="temp" id="temp">--°</div>
+      <div class="cond" id="cond">Loading weather…</div>
+      <div class="meta" id="wmeta"></div>
+      <div class="card-foot">
+        <span id="sunText"></span>
+        <button type="button" class="text-btn" id="editBtn">Edit place</button>
+      </div>
+    </div>
+  </section>
+
+  <div class="notes">
+    <p class="calib" id="calib" hidden>Compass is unsure. Move your phone in a figure 8 a few times.</p>
+    <p id="orientNote">Hold your phone flat with the top edge pointing ahead.</p>
+    <p id="statusText"></p>
+    <p>Imagery: <a href="https://s2maps.eu" target="_blank" rel="noopener">Sentinel-2 cloudless</a> by EOX IT Services GmbH (contains modified Copernicus Sentinel data 2020). Weather: <a href="https://open-meteo.com" target="_blank" rel="noopener">Open-Meteo</a>. Place search: <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a>.</p>
+  </div>
+</main>
+
+<div class="sheet-wrap" id="sheetWrap" hidden>
+  <section class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+    <h2 id="sheetTitle">Add a place</h2>
+    <p>Places are saved only on this phone.</p>
+    <label class="field">Name
+      <input type="text" id="fName" maxlength="24" placeholder="My spot" autocomplete="off">
+    </label>
+    <div class="field">Color
+      <div class="swatches" id="swatches"></div>
+    </div>
+    <div class="field">Location
+      <div class="search-row">
+        <input type="search" id="fQuery" placeholder="Search an address or place" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Search an address or place" enterkeyhint="search">
+        <button type="button" class="btn" id="fSearch">Search</button>
+      </div>
+      <div class="results" id="fResults" role="list"></div>
+      <button type="button" class="btn" id="fHere">Use where I'm standing</button>
+      <div class="picked" id="fPicked" hidden></div>
+    </div>
+    <div class="msg" id="fMsg" aria-live="polite"></div>
+    <div class="row">
+      <button type="button" class="btn" id="fCancel">Cancel</button>
+      <button type="button" class="btn primary" id="fSave">Save</button>
+    </div>
+    <button type="button" class="btn danger" id="fDelete" hidden>Delete this place</button>
+  </section>
+</div>
+
+<script>
+var WMM = (function () {
+  var EPOCH = 2025.0, MAXORD = 12;
+  var COF = [1,0,-29351.8,0.0,12.0,0.0,1,1,-1410.8,4545.4,9.7,-21.5,2,0,-2556.6,0.0,-11.6,0.0,2,1,2951.1,-3133.6,-5.2,-27.7,2,2,1649.3,-815.1,-8.0,-12.1,3,0,1361.0,0.0,-1.3,0.0,3,1,-2404.1,-56.6,-4.2,4.0,3,2,1243.8,237.5,0.4,-0.3,3,3,453.6,-549.5,-15.6,-4.1,4,0,895.0,0.0,-1.6,0.0,4,1,799.5,278.6,-2.4,-1.1,4,2,55.7,-133.9,-6.0,4.1,4,3,-281.1,212.0,5.6,1.6,4,4,12.1,-375.6,-7.0,-4.4,5,0,-233.2,0.0,0.6,0.0,5,1,368.9,45.4,1.4,-0.5,5,2,187.2,220.2,0.0,2.2,5,3,-138.7,-122.9,0.6,0.4,5,4,-142.0,43.0,2.2,1.7,5,5,20.9,106.1,0.9,1.9,6,0,64.4,0.0,-0.2,0.0,6,1,63.8,-18.4,-0.4,0.3,6,2,76.9,16.8,0.9,-1.6,6,3,-115.7,48.8,1.2,-0.4,6,4,-40.9,-59.8,-0.9,0.9,6,5,14.9,10.9,0.3,0.7,6,6,-60.7,72.7,0.9,0.9,7,0,79.5,0.0,-0.0,0.0,7,1,-77.0,-48.9,-0.1,0.6,7,2,-8.8,-14.4,-0.1,0.5,7,3,59.3,-1.0,0.5,-0.8,7,4,15.8,23.4,-0.1,0.0,7,5,2.5,-7.4,-0.8,-1.0,7,6,-11.1,-25.1,-0.8,0.6,7,7,14.2,-2.3,0.8,-0.2,8,0,23.2,0.0,-0.1,0.0,8,1,10.8,7.1,0.2,-0.2,8,2,-17.5,-12.6,0.0,0.5,8,3,2.0,11.4,0.5,-0.4,8,4,-21.7,-9.7,-0.1,0.4,8,5,16.9,12.7,0.3,-0.5,8,6,15.0,0.7,0.2,-0.6,8,7,-16.8,-5.2,-0.0,0.3,8,8,0.9,3.9,0.2,0.2,9,0,4.6,0.0,-0.0,0.0,9,1,7.8,-24.8,-0.1,-0.3,9,2,3.0,12.2,0.1,0.3,9,3,-0.2,8.3,0.3,-0.3,9,4,-2.5,-3.3,-0.3,0.3,9,5,-13.1,-5.2,0.0,0.2,9,6,2.4,7.2,0.3,-0.1,9,7,8.6,-0.6,-0.1,-0.2,9,8,-8.7,0.8,0.1,0.4,9,9,-12.9,10.0,-0.1,0.1,10,0,-1.3,0.0,0.1,0.0,10,1,-6.4,3.3,0.0,0.0,10,2,0.2,0.0,0.1,-0.0,10,3,2.0,2.4,0.1,-0.2,10,4,-1.0,5.3,-0.0,0.1,10,5,-0.6,-9.1,-0.3,-0.1,10,6,-0.9,0.4,0.0,0.1,10,7,1.5,-4.2,-0.1,0.0,10,8,0.9,-3.8,-0.1,-0.1,10,9,-2.7,0.9,-0.0,0.2,10,10,-3.9,-9.1,-0.0,-0.0,11,0,2.9,0.0,0.0,0.0,11,1,-1.5,0.0,-0.0,-0.0,11,2,-2.5,2.9,0.0,0.1,11,3,2.4,-0.6,0.0,-0.0,11,4,-0.6,0.2,0.0,0.1,11,5,-0.1,0.5,-0.1,-0.0,11,6,-0.6,-0.3,0.0,-0.0,11,7,-0.1,-1.2,-0.0,0.1,11,8,1.1,-1.7,-0.1,-0.0,11,9,-1.0,-2.9,-0.1,0.0,11,10,-0.2,-1.8,-0.1,0.0,11,11,2.6,-2.3,-0.1,0.0,12,0,-2.0,0.0,0.0,0.0,12,1,-0.2,-1.3,0.0,-0.0,12,2,0.3,0.7,-0.0,0.0,12,3,1.2,1.0,-0.0,-0.1,12,4,-1.3,-1.4,-0.0,0.1,12,5,0.6,-0.0,-0.0,-0.0,12,6,0.6,0.6,0.1,-0.0,12,7,0.5,-0.1,-0.0,-0.0,12,8,-0.1,0.8,0.0,0.0,12,9,-0.4,0.1,0.0,-0.0,12,10,-0.2,-1.0,-0.1,-0.0,12,11,-1.3,0.1,-0.0,0.0,12,12,-0.7,0.2,-0.1,-0.1];
+  var c = [], cd = [], snorm = [], k = [], fn = [], fm = [];
+  for (var i = 0; i <= MAXORD; i++) { c.push(new Array(13).fill(0)); cd.push(new Array(13).fill(0)); snorm.push(new Array(13).fill(0)); k.push(new Array(13).fill(0)); }
+  for (var r = 0; r < COF.length; r += 6) {
+    var n = COF[r], m = COF[r + 1];
+    c[m][n] = COF[r + 2]; cd[m][n] = COF[r + 4];
+    if (m !== 0) { c[n][m - 1] = COF[r + 3]; cd[n][m - 1] = COF[r + 5]; }
+  }
+  snorm[0][0] = 1; fn[0] = 0; fm[0] = 0;
+  for (var n = 1; n <= MAXORD; n++) {
+    snorm[0][n] = snorm[0][n - 1] * (2 * n - 1) / n;
+    var j = 2;
+    for (var m = 0; m <= n; m++) {
+      k[m][n] = ((n - 1) * (n - 1) - m * m) / ((2 * n - 1) * (2 * n - 3));
+      if (m > 0) {
+        var flnmj = ((n - m + 1) * j) / (n + m);
+        snorm[m][n] = snorm[m - 1][n] * Math.sqrt(flnmj);
+        j = 1;
+        c[n][m - 1] = snorm[m][n] * c[n][m - 1];
+        cd[n][m - 1] = snorm[m][n] * cd[n][m - 1];
+      }
+      c[m][n] = snorm[m][n] * c[m][n];
+      cd[m][n] = snorm[m][n] * cd[m][n];
+    }
+    fn[n] = n + 1; fm[n] = n;
+  }
+  k[1][1] = 0;
+
+  // Declination in degrees (east positive). altKm above the ellipsoid, year as decimal.
+  return function declination(glat, glon, altKm, year) {
+    var dt = year - EPOCH, rad = Math.PI / 180;
+    var a = 6378.137, b = 6356.7523142, re = 6371.2;
+    var a2 = a * a, b2 = b * b, c2 = a2 - b2, a4 = a2 * a2, b4 = b2 * b2, c4 = a4 - b4;
+    var rlat = glat * rad, rlon = glon * rad;
+    var srlat = Math.sin(rlat), crlat = Math.cos(rlat), srlat2 = srlat * srlat, crlat2 = crlat * crlat;
+    var q = Math.sqrt(a2 - c2 * srlat2), q1 = altKm * q, q2 = ((q1 + a2) / (q1 + b2)); q2 *= q2;
+    var ct = srlat / Math.sqrt(q2 * crlat2 + srlat2), st = Math.sqrt(1 - ct * ct);
+    var r2 = altKm * altKm + 2 * q1 + (a4 - c4 * srlat2) / (q * q), rr = Math.sqrt(r2);
+    var d = Math.sqrt(a2 * crlat2 + b2 * srlat2);
+    var ca = (altKm + d) / rr, sa = c2 * crlat * srlat / (rr * d);
+    var sp = [0, Math.sin(rlon)], cp = [1, Math.cos(rlon)];
+    for (var m = 2; m <= MAXORD; m++) { sp[m] = sp[1] * cp[m - 1] + cp[1] * sp[m - 1]; cp[m] = cp[1] * cp[m - 1] - sp[1] * sp[m - 1]; }
+    var p = [], dp = [], tc = [], pp = [1];
+    for (var i = 0; i <= MAXORD; i++) { p.push(new Array(13).fill(0)); dp.push(new Array(13).fill(0)); tc.push(new Array(13).fill(0)); }
+    p[0][0] = 1;
+    var aor = re / rr, ar = aor * aor, br = 0, bt = 0, bp = 0, bpp = 0;
+    for (var n = 1; n <= MAXORD; n++) {
+      ar *= aor;
+      for (var m = 0; m <= n; m++) {
+        if (n === m) {
+          p[m][n] = st * p[m - 1][n - 1];
+          dp[m][n] = st * dp[m - 1][n - 1] + ct * p[m - 1][n - 1];
+        } else if (n === 1 && m === 0) {
+          p[m][n] = ct * p[m][n - 1];
+          dp[m][n] = ct * dp[m][n - 1] - st * p[m][n - 1];
+        } else {
+          if (m > n - 2) { p[m][n - 2] = 0; dp[m][n - 2] = 0; }
+          p[m][n] = ct * p[m][n - 1] - k[m][n] * p[m][n - 2];
+          dp[m][n] = ct * dp[m][n - 1] - st * p[m][n - 1] - k[m][n] * dp[m][n - 2];
+        }
+        tc[m][n] = c[m][n] + dt * cd[m][n];
+        if (m !== 0) tc[n][m - 1] = c[n][m - 1] + dt * cd[n][m - 1];
+        var par = ar * p[m][n], temp1, temp2;
+        if (m === 0) { temp1 = tc[m][n] * cp[m]; temp2 = tc[m][n] * sp[m]; }
+        else { temp1 = tc[m][n] * cp[m] + tc[n][m - 1] * sp[m]; temp2 = tc[m][n] * sp[m] - tc[n][m - 1] * cp[m]; }
+        bt -= ar * temp1 * dp[m][n];
+        bp += fm[m] * temp2 * par;
+        br += fn[n] * temp1 * par;
+        if (st === 0 && m === 1) {
+          pp[n] = n === 1 ? pp[n - 1] : ct * pp[n - 1] - k[m][n] * pp[n - 2];
+          bpp += fm[m] * temp2 * ar * pp[n];
+        }
+      }
+    }
+    bp = st === 0 ? bpp : bp / st;
+    var bx = -bt * ca - br * sa, by = bp;
+    return Math.atan2(by, bx) / rad;
+  };
+})();
+
+var GEO = (function () {
+  var a = 6378137, f = 1 / 298.257223563, b = a * (1 - f), e2 = f * (2 - f), rad = Math.PI / 180;
+  // Vincenty inverse on WGS84: surface distance (m) and starting direction (deg from true north)
+  function geodesic(lat1, lon1, lat2, lon2) {
+    var L = (lon2 - lon1) * rad;
+    var U1 = Math.atan((1 - f) * Math.tan(lat1 * rad)), U2 = Math.atan((1 - f) * Math.tan(lat2 * rad));
+    var sU1 = Math.sin(U1), cU1 = Math.cos(U1), sU2 = Math.sin(U2), cU2 = Math.cos(U2);
+    var lam = L, lamP, iter = 0, sSig, cSig, sig, sAl, c2Al, c2Sm, C, sLam, cLam;
+    do {
+      sLam = Math.sin(lam); cLam = Math.cos(lam);
+      sSig = Math.sqrt((cU2 * sLam) * (cU2 * sLam) + (cU1 * sU2 - sU1 * cU2 * cLam) * (cU1 * sU2 - sU1 * cU2 * cLam));
+      if (sSig === 0) return { dist: 0, az: 0 };
+      cSig = sU1 * sU2 + cU1 * cU2 * cLam;
+      sig = Math.atan2(sSig, cSig);
+      sAl = cU1 * cU2 * sLam / sSig;
+      c2Al = 1 - sAl * sAl;
+      c2Sm = c2Al !== 0 ? cSig - 2 * sU1 * sU2 / c2Al : 0;
+      C = f / 16 * c2Al * (4 + f * (4 - 3 * c2Al));
+      lamP = lam;
+      lam = L + (1 - C) * f * sAl * (sig + C * sSig * (c2Sm + C * cSig * (-1 + 2 * c2Sm * c2Sm)));
+    } while (Math.abs(lam - lamP) > 1e-12 && ++iter < 200);
+    if (iter >= 200) return spherical(lat1, lon1, lat2, lon2);
+    var u2 = c2Al * (a * a - b * b) / (b * b);
+    var A = 1 + u2 / 16384 * (4096 + u2 * (-768 + u2 * (320 - 175 * u2)));
+    var B = u2 / 1024 * (256 + u2 * (-128 + u2 * (74 - 47 * u2)));
+    var dSig = B * sSig * (c2Sm + B / 4 * (cSig * (-1 + 2 * c2Sm * c2Sm) - B / 6 * c2Sm * (-3 + 4 * sSig * sSig) * (-3 + 4 * c2Sm * c2Sm)));
+    var s = b * A * (sig - dSig);
+    var az = Math.atan2(cU2 * Math.sin(lam), cU1 * sU2 - sU1 * cU2 * Math.cos(lam)) / rad;
+    return { dist: s, az: (az + 360) % 360 };
+  }
+  function spherical(lat1, lon1, lat2, lon2) {
+    var p1 = lat1 * rad, p2 = lat2 * rad, dl = (lon2 - lon1) * rad, R = 6371008.8;
+    var h = Math.sin((p2 - p1) / 2) ** 2 + Math.cos(p1) * Math.cos(p2) * Math.sin(dl / 2) ** 2;
+    var y = Math.sin(dl) * Math.cos(p2), x = Math.cos(p1) * Math.sin(p2) - Math.sin(p1) * Math.cos(p2) * Math.cos(dl);
+    return { dist: 2 * R * Math.asin(Math.sqrt(h)), az: (Math.atan2(y, x) / rad + 360) % 360 };
+  }
+  function ecef(lat, lon, h) {
+    var p = lat * rad, l = lon * rad, sp = Math.sin(p), N = a / Math.sqrt(1 - e2 * sp * sp);
+    return [(N + h) * Math.cos(p) * Math.cos(l), (N + h) * Math.cos(p) * Math.sin(l), (N * (1 - e2) + h) * sp];
+  }
+  // Straight 3D line (through the Earth): length, direction, and tilt below level
+  function chord(lat1, lon1, h1, lat2, lon2, h2) {
+    var A = ecef(lat1, lon1, h1), B = ecef(lat2, lon2, h2);
+    var dx = B[0] - A[0], dy = B[1] - A[1], dz = B[2] - A[2];
+    var p = lat1 * rad, l = lon1 * rad, sp = Math.sin(p), cp = Math.cos(p), sl = Math.sin(l), cl = Math.cos(l);
+    var e = -sl * dx + cl * dy;
+    var n = -sp * cl * dx - sp * sl * dy + cp * dz;
+    var u = cp * cl * dx + cp * sl * dy + sp * dz;
+    return {
+      dist: Math.sqrt(dx * dx + dy * dy + dz * dz),
+      az: (Math.atan2(e, n) / rad + 360) % 360,
+      el: Math.atan2(u, Math.sqrt(e * e + n * n)) / rad
+    };
+  }
+  return { geodesic: geodesic, chord: chord };
+})();
+
+(function () {
+  var rad = Math.PI / 180;
+  var SWATCHES = ["#E64980", "#F76707", "#F59F00", "#2B8A3E", "#0CA678", "#1C7ED6", "#7048E8", "#495057"];
+  var DIRS = ["North", "North-northeast", "Northeast", "East-northeast", "East", "East-southeast",
+    "Southeast", "South-southeast", "South", "South-southwest", "Southwest", "West-southwest",
+    "West", "West-northwest", "Northwest", "North-northwest"];
+  var WMO = { 0: "Clear", 1: "Mostly clear", 2: "Partly cloudy", 3: "Overcast", 45: "Fog", 48: "Freezing fog",
+    51: "Light drizzle", 53: "Drizzle", 55: "Heavy drizzle", 56: "Freezing drizzle", 57: "Freezing drizzle",
+    61: "Light rain", 63: "Rain", 65: "Heavy rain", 66: "Freezing rain", 67: "Freezing rain",
+    71: "Light snow", 73: "Snow", 75: "Heavy snow", 77: "Snow grains", 80: "Rain showers", 81: "Rain showers",
+    82: "Heavy showers", 85: "Snow showers", 86: "Snow showers", 95: "Thunderstorm", 96: "Thunderstorm with hail", 99: "Thunderstorm with hail" };
+
+  function $(id) { return document.getElementById(id); }
+  function norm(d) { return ((d % 360) + 360) % 360; }
+  function clamp(x, a, b) { return Math.max(a, Math.min(b, x)); }
+  function smooth(e0, e1, x) { var t = clamp((x - e0) / (e1 - e0), 0, 1); return t * t * (3 - 2 * t); }
+  function uid() { return Math.random().toString(36).slice(2, 10); }
+
+  // ---------- Saved data (on this phone only) ----------
+  var CUPERTINO = { id: "cupertino", name: "Cupertino", addr: "Cupertino, California", color: "#1C7ED6", lat: 37.3229978, lon: -122.0321823, alt: null };
+  var store = { places: [], sel: null, mode: "curve", zoom: 13, tipClosed: false };
+  var loaded = null;
+  try { loaded = JSON.parse(localStorage.getItem("tracker.v3") || "null"); } catch (e) {}
+  if (loaded && Array.isArray(loaded.places)) {
+    store = Object.assign(store, loaded);
+  } else {
+    // First run of this version: keep places saved by older versions, drop the old built-in school
+    store.places.push(CUPERTINO);
+    try {
+      var v2 = JSON.parse(localStorage.getItem("tracker.v2") || "null");
+      if (v2 && Array.isArray(v2.places)) {
+        v2.places.forEach(function (p) { if (p.id !== "mr") store.places.push(p); });
+        ["mode", "zoom", "tipClosed"].forEach(function (k) { if (v2[k] != null) store[k] = v2[k]; });
+      } else {
+        var old = JSON.parse(localStorage.getItem("tracker") || "null");
+        if (old && old.spot && isFinite(old.spot.lat)) {
+          store.places.push({ id: uid(), name: old.spot.name || "My spot", color: "#E64980", lat: old.spot.lat, lon: old.spot.lon, alt: null });
+        }
+      }
+    } catch (e) {}
+    store.sel = "cupertino";
+  }
+  if (!store.places.some(function (p) { return p.id === store.sel; })) store.sel = store.places[0] ? store.places[0].id : null;
+  function save() { try { localStorage.setItem("tracker.v3", JSON.stringify(store)); } catch (e) {} }
+  function place() { for (var i = 0; i < store.places.length; i++) if (store.places[i].id === store.sel) return store.places[i]; return null; }
+
+  // ---------- Color ----------
+  function onColor(hex) {
+    var n = parseInt(hex.slice(1), 16), r = (n >> 16) / 255, g = (n >> 8 & 255) / 255, b = (n & 255) / 255;
+    function lin(c) { return c <= 0.03928 ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4); }
+    var L = 0.2126 * lin(r) + 0.7152 * lin(g) + 0.0722 * lin(b);
+    return L > 0.36 ? "#111827" : "#FFFFFF";
+  }
+  function applyAccent() {
+    var p = place(), c = p ? p.color : "#1C7ED6";
+    document.body.style.setProperty("--accent", c);
+    document.body.style.setProperty("--on-accent", onColor(c));
+  }
+
+  // ---------- Dial ticks ----------
+  (function () {
+    var g = $("ticks"), NS = "http://www.w3.org/2000/svg";
+    for (var a = 0; a < 360; a += 5) {
+      var major = a % 30 === 0;
+      if (a % 90 !== 0) {
+        var l = document.createElementNS(NS, "line");
+        l.setAttribute("x1", "150"); l.setAttribute("x2", "150");
+        l.setAttribute("y1", "15"); l.setAttribute("y2", major ? "29" : "22");
+        l.setAttribute("transform", "rotate(" + a + " 150 150)");
+        l.setAttribute("class", major ? "tick major" : "tick");
+        g.appendChild(l);
+      }
+      if (major && a % 90 !== 0) {
+        var t = document.createElementNS(NS, "text"), r = 108 + 9;
+        t.setAttribute("x", (150 + r * Math.sin(a * rad)).toFixed(1));
+        t.setAttribute("y", (150 - r * Math.cos(a * rad)).toFixed(1));
+        t.setAttribute("class", "deg");
+        t.textContent = a;
+        g.appendChild(t);
+      }
+    }
+    [["N", 0], ["E", 90], ["S", 180], ["W", 270]].forEach(function (c) {
+      var t = document.createElementNS(NS, "text"), r = 118;
+      t.setAttribute("x", (150 + r * Math.sin(c[1] * rad)).toFixed(1));
+      t.setAttribute("y", (150 - r * Math.cos(c[1] * rad)).toFixed(1));
+      t.setAttribute("class", c[0] === "N" ? "card-pt north" : "card-pt");
+      t.textContent = c[0];
+      g.appendChild(t);
+    });
+  })();
+
+  // ---------- Live state ----------
+  var started = false, pos = null, lastFix = 0, watchId = null;
+  var heading = null, hx = null, hy = null, compassAcc = null, gotHeading = false, decl = 0;
+  var calc = null, ringRot = 0, needleRot = 0, frame = 0;
+
+  function decimalYear(d) {
+    var y = d.getUTCFullYear(), start = Date.UTC(y, 0, 1), end = Date.UTC(y + 1, 0, 1);
+    return y + (d - start) / (end - start);
+  }
+  function updateDeclination() {
+    var ref = pos || place();
+    if (!ref) return;
+    try { decl = WMM(ref.lat, ref.lon, ((pos && pos.alt) || 0) / 1000, decimalYear(new Date())); } catch (e) { decl = 0; }
+  }
+
+  function compute() {
+    var p = place();
+    if (!p || !pos) { calc = null; return; }
+    var hU = pos.alt != null ? pos.alt : 0, hT = p.alt != null ? p.alt : hU;
+    var g = GEO.geodesic(pos.lat, pos.lon, p.lat, p.lon);
+    var c = GEO.chord(pos.lat, pos.lon, hU, p.lat, p.lon, hT);
+    var c0 = GEO.chord(pos.lat, pos.lon, 0, p.lat, p.lon, 0);
+    var R = 6371008.8;
+    calc = {
+      g: g, c: c,
+      bulge: R * (1 - Math.cos(g.dist / (2 * R))),
+      shorter: Math.max(0, g.dist - c0.dist)
+    };
+  }
+
+  function fmtDist(m) {
+    var mi = m / 1609.344;
+    if (mi < 0.1) return [Math.round(m * 3.28084).toLocaleString("en-US"), "ft"];
+    if (mi < 100) return [mi.toFixed(2), "mi"];
+    return [Math.round(mi).toLocaleString("en-US"), "mi"];
+  }
+  function fmtSmall(m) {
+    var ft = m * 3.28084;
+    if (ft >= 1) return (ft < 10 ? ft.toFixed(1) : Math.round(ft).toLocaleString("en-US")) + " ft";
+    var inch = ft * 12;
+    return (inch < 0.1 ? inch.toFixed(2) : inch.toFixed(1)) + " in";
+  }
+  function arc(theta) {
+    if (!(theta > 0.4) || theta >= 89) return "";
+    var r = 92, a1 = -theta * rad, a2 = theta * rad;
+    var x1 = 150 + r * Math.sin(a1), y1 = 150 - r * Math.cos(a1), x2 = 150 + r * Math.sin(a2), y2 = 150 - r * Math.cos(a2);
+    return "M" + x1.toFixed(2) + " " + y1.toFixed(2) + " A" + r + " " + r + " 0 0 1 " + x2.toFixed(2) + " " + y2.toFixed(2);
+  }
+  function unwrap(prev, next) { var d = ((next - prev) % 360 + 540) % 360 - 180; return prev + d; }
+
+  function drawCompass() {
+    frame = 0;
+    var h = heading == null ? 0 : heading;
+    ringRot = unwrap(ringRot, -h);
+    $("ring").style.transform = "rotate(" + ringRot.toFixed(2) + "deg)";
+
+    var p = place(), needle = $("needle");
+    $("here").hidden = true;
+    if (!p) { needle.classList.add("off"); setText("dist", "—"); setText("unit", ""); setText("dir", "Tap + to add a place"); setText("detail", ""); return; }
+    if (!calc) {
+      needle.classList.add("off");
+      setText("dist", "—"); setText("unit", "");
+      setText("dir", started ? "Finding you…" : "Tap Start to point the way");
+      setText("detail", "");
+      return;
+    }
+    var curve = store.mode === "curve";
+    var az = curve ? calc.g.az : calc.c.az, d = curve ? calc.g.dist : calc.c.dist;
+    if (calc.g.dist <= Math.max(12, pos.acc || 0)) {
+      needle.classList.add("off");
+      $("here").hidden = false;
+      setText("dist", "0"); setText("unit", "ft");
+      setText("dir", "You're at " + p.name);
+      setText("detail", "");
+      return;
+    }
+    needleRot = unwrap(needleRot, az - h);
+    needle.style.transform = "rotate(" + needleRot.toFixed(2) + "deg)";
+    needle.classList.remove("off");
+
+    var gpsUnc = pos.acc >= calc.g.dist ? 90 : Math.atan(pos.acc / calc.g.dist) / rad;
+    var unc = Math.sqrt(gpsUnc * gpsUnc + (heading != null && compassAcc > 0 ? compassAcc * compassAcc : 0));
+    $("unc").setAttribute("d", arc(unc));
+
+    var f = fmtDist(d);
+    setText("dist", f[0]); setText("unit", f[1]);
+    setText("dir", DIRS[Math.round(az / 22.5) % 16] + " at " + az.toFixed(1) + "°");
+    if (curve) {
+      setText("detail", "Shortest path along the ground, following the Earth's curve. Start off in this direction.");
+    } else {
+      var el = calc.c.el;
+      setText("detail", "Straight through the Earth: aim " + Math.abs(el).toFixed(2) + "° " + (el < 0 ? "below" : "above") +
+        " level. The ground bulges " + fmtSmall(calc.bulge) + " between you, and this line is " + fmtSmall(calc.shorter) + " shorter.");
+    }
+  }
+  var lastText = {};
+  function setText(id, t) { if (lastText[id] !== t) { lastText[id] = t; $(id).textContent = t; } }
+  function schedule() { if (!frame) frame = requestAnimationFrame(drawCompass); }
+
+  // ---------- Location ----------
+  function feet(m) { return Math.max(1, Math.round(m * 3.28084)); }
+  function updateStatus() {
+    if (!pos) return;
+    if ((Date.now() - lastFix) / 1000 > 45) { setText("statusText", "Waiting for a fresh location…"); return; }
+    setText("statusText", "GPS accurate to about " + (pos.acc < 160 ? feet(pos.acc) + " ft" : (pos.acc / 1609.344).toFixed(1) + " mi") +
+      ". The shaded arc shows how sure the needle is.");
+  }
+  function onPos(g) {
+    var c = g.coords;
+    // Skip a much worse reading if a good one arrived moments ago
+    if (pos && c.accuracy > pos.acc * 3 && Date.now() - lastFix < 8000) return;
+    var moved = !pos || GEO.geodesic(pos.lat, pos.lon, c.latitude, c.longitude).dist > 2000;
+    pos = { lat: c.latitude, lon: c.longitude, acc: c.accuracy, alt: c.altitude };
+    lastFix = Date.now();
+    if (moved) updateDeclination();
+    compute();
+    updateStatus();
+    schedule();
+  }
+  function onErr(err) {
+    if (err.code === 1) {
+      setText("dir", "Location is off");
+      setText("statusText", "Turn on Settings › Privacy & Security › Location Services, allow it for Safari Websites, then reopen Tracker.");
+    } else if (err.code === 2) {
+      setText("statusText", "No location fix yet. Moving near a window or outside helps.");
+    } else if (!pos) {
+      setText("statusText", "Still looking for you…");
+    }
+  }
+  function startLocation() {
+    if (watchId != null || !("geolocation" in navigator)) return;
+    watchId = navigator.geolocation.watchPosition(onPos, onErr, { enableHighAccuracy: true, maximumAge: 0, timeout: 30000 });
+  }
+
+  // ---------- Compass ----------
+  function screenAngle() {
+    return (screen.orientation && typeof screen.orientation.angle === "number") ? screen.orientation.angle : (window.orientation || 0);
+  }
+  function feedHeading(deg) {
+    var r = deg * rad;
+    if (hx == null) { hx = Math.cos(r); hy = Math.sin(r); }
+    else { hx += 0.18 * (Math.cos(r) - hx); hy += 0.18 * (Math.sin(r) - hy); }
+    heading = norm(Math.atan2(hy, hx) / rad);
+    gotHeading = true;
+    schedule();
+  }
+  function onOrient(e) {
+    var c = e.webkitCompassHeading;
+    if (typeof c === "number" && !isNaN(c) && c >= 0) {
+      compassAcc = typeof e.webkitCompassAccuracy === "number" ? e.webkitCompassAccuracy : null;
+      $("calib").hidden = !(compassAcc != null && (compassAcc < 0 || compassAcc > 20));
+      feedHeading(c + decl + screenAngle()); // magnetic → true north
+    }
+  }
+  function onAbs(e) {
+    if (e.absolute && e.alpha != null) feedHeading(360 - e.alpha + decl + screenAngle());
+  }
+  function beginCompass() {
+    window.addEventListener("deviceorientation", onOrient, true);
+    window.addEventListener("deviceorientationabsolute", onAbs, true);
+    setTimeout(function () {
+      if (!gotHeading) setText("orientNote", "No compass reading yet, so north is at the top for now.");
+    }, 3000);
+  }
+  function startCompass() {
+    if (typeof DeviceOrientationEvent === "undefined") { setText("orientNote", "This device has no compass, so north is at the top."); return; }
+    if (typeof DeviceOrientationEvent.requestPermission === "function") {
+      DeviceOrientationEvent.requestPermission().then(function (r) {
+        if (r === "granted") beginCompass();
+        else setText("orientNote", "Motion access was declined. Close and reopen Tracker, tap Start, then tap Allow.");
+      }).catch(function () { setText("orientNote", "The compass couldn't start here, so north is at the top."); });
+    } else beginCompass();
+  }
+  function keepAwake() { try { if ("wakeLock" in navigator) navigator.wakeLock.request("screen").catch(function () {}); } catch (e) {} }
+  document.addEventListener("visibilitychange", function () { if (started && document.visibilityState === "visible") keepAwake(); });
+
+  function secure() {
+    if (window.isSecureContext) return true;
+    setText("dir", "Open this from an https link");
+    setText("statusText", "iPhone only shares location and compass with pages on a secure (https) web address.");
+    return false;
+  }
+  $("start").addEventListener("click", function () {
+    if (!secure()) return;
+    started = true;
+    $("start").hidden = true;
+    startCompass(); // must run right inside the tap on iPhone
+    startLocation();
+    keepAwake();
+    schedule();
+  });
+
+  // ---------- Satellite card ----------
+  function sunElevation(lat, lon, t) {
+    var d = t / 86400000 + 2440587.5 - 2451545.0;
+    var g = (357.529 + 0.98560028 * d) * rad, q = 280.459 + 0.98564736 * d;
+    var L = (q + 1.915 * Math.sin(g) + 0.020 * Math.sin(2 * g)) * rad, e = (23.439 - 0.00000036 * d) * rad;
+    var ra = Math.atan2(Math.cos(e) * Math.sin(L), Math.cos(L)), dec = Math.asin(Math.sin(e) * Math.sin(L));
+    var gmst = norm(280.46061837 + 360.98564736629 * d);
+    var H = (gmst + lon) * rad - ra;
+    return Math.asin(Math.sin(lat * rad) * Math.sin(dec) + Math.cos(lat * rad) * Math.cos(dec) * Math.cos(H)) / rad;
+  }
+  function renderTiles() {
+    var p = place(), box = $("tiles");
+    box.textContent = "";
+    if (!p) return;
+    var W = $("sat").clientWidth, H = $("sat").clientHeight, z = store.zoom, n = Math.pow(2, z), size = 256;
+    var px = (p.lon + 180) / 360 * n * size;
+    var s = Math.sin(p.lat * rad);
+    var py = (0.5 - Math.log((1 + s) / (1 - s)) / (4 * Math.PI)) * n * size;
+    var x0 = Math.floor((px - W / 2) / size), x1 = Math.floor((px + W / 2) / size);
+    var y0 = Math.floor((py - H / 2) / size), y1 = Math.floor((py + H / 2) / size);
+    for (var tx = x0; tx <= x1; tx++) for (var ty = y0; ty <= y1; ty++) {
+      if (ty < 0 || ty >= n) continue;
+      var img = new Image();
+      img.alt = "";
+      img.decoding = "async";
+      img.style.left = Math.round(tx * size - px + W / 2) + "px";
+      img.style.top = Math.round(ty * size - py + H / 2) + "px";
+      img.onerror = function () { this.remove(); };
+      img.src = "https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless-2020_3857/default/g/" + z + "/" + ty + "/" + (((tx % n) + n) % n) + ".jpg";
+      box.appendChild(img);
+    }
+  }
+  function lightCard() {
+    var p = place();
+    if (!p) return;
+    var now = Date.now(), el = sunElevation(p.lat, p.lon, now), rising = sunElevation(p.lat, p.lon, now + 600000) > el;
+    var b = 0.3 + 0.7 * smooth(-12, 4, el), sat = 0.45 + 0.6 * smooth(-10, 6, el);
+    $("tiles").style.filter = "brightness(" + b.toFixed(2) + ") saturate(" + sat.toFixed(2) + ")";
+    $("shWarm").style.opacity = (Math.max(0, 1 - Math.abs(el - 3) / 9)).toFixed(2);
+    $("shDusk").style.opacity = (Math.max(0, 1 - Math.abs(el + 5) / 6) * 0.9).toFixed(2);
+    $("shNight").style.opacity = (smooth(-4, -14, el) * 0.85).toFixed(2);
+    $("stars").style.opacity = smooth(-7, -14, el).toFixed(2);
+    var phase = el > 10 ? "Daylight" : el > 0 ? "Golden hour" : el > -6 ? (rising ? "Dawn" : "Dusk") : el > -12 ? "Twilight" : "Night";
+    setText("sunText", phase + ", sun " + Math.abs(el).toFixed(0) + "° " + (el >= 0 ? "up" : "below the horizon"));
+
+    var w = weather[p.id], fmtOpts = { hour: "numeric", minute: "2-digit" };
+    var t;
+    if (w && w.data && typeof w.data.utc_offset_seconds === "number") {
+      t = new Date(now + w.data.utc_offset_seconds * 1000).toLocaleTimeString("en-US", Object.assign({ timeZone: "UTC" }, fmtOpts));
+    } else t = new Date(now).toLocaleTimeString("en-US", fmtOpts);
+    setText("satTime", t);
+  }
+
+  // ---------- Weather ----------
+  var weather = {};
+  function renderWeather() {
+    var p = place(), w = p && weather[p.id];
+    if (!w || !w.data) { setText("temp", "--°"); setText("cond", w && w.failed ? "Weather unavailable" : "Loading weather…"); setText("wmeta", ""); return; }
+    var c = w.data.current;
+    setText("temp", Math.round(c.temperature_2m) + "°");
+    setText("cond", WMO[c.weather_code] || "Weather");
+    setText("wmeta", "Feels like " + Math.round(c.apparent_temperature) + "°, wind " + Math.round(c.wind_speed_10m) + " mph, humidity " + Math.round(c.relative_humidity_2m) + "%");
+  }
+  function loadWeather(force) {
+    var p = place();
+    if (!p) return;
+    var w = weather[p.id];
+    if (!force && w && w.data && Date.now() - w.t < 600000) { renderWeather(); return; }
+    var id = p.id;
+    var url = "https://api.open-meteo.com/v1/forecast?latitude=" + p.lat.toFixed(4) + "&longitude=" + p.lon.toFixed(4) +
+      "&current=temperature_2m,apparent_temperature,relative_humidity_2m,weather_code,wind_speed_10m" +
+      "&temperature_unit=fahrenheit&wind_speed_unit=mph&timezone=auto";
+    fetch(url).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (data) {
+      weather[id] = { t: Date.now(), data: data };
+      if (store.sel === id) { renderWeather(); lightCard(); }
+    }).catch(function () {
+      weather[id] = { t: Date.now(), data: weather[id] && weather[id].data, failed: true };
+      if (store.sel === id) renderWeather();
+    });
+    renderWeather();
+  }
+
+  // ---------- Chips & full render ----------
+  function renderChips() {
+    var box = $("chips");
+    box.textContent = "";
+    store.places.forEach(function (p) {
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "chip";
+      b.style.setProperty("--c", p.color);
+      b.style.setProperty("--on", onColor(p.color));
+      b.setAttribute("aria-pressed", String(p.id === store.sel));
+      var dot = document.createElement("span"); dot.className = "dot";
+      var name = document.createElement("span"); name.textContent = p.name;
+      b.appendChild(dot); b.appendChild(name);
+      b.addEventListener("click", function () { select(p.id); });
+      box.appendChild(b);
+    });
+    var add = document.createElement("button");
+    add.type = "button"; add.className = "chip add"; add.textContent = "+ Add place";
+    add.addEventListener("click", function () { openSheet(null); });
+    box.appendChild(add);
+  }
+  function renderAll() {
+    applyAccent();
+    renderChips();
+    document.querySelectorAll("[data-mode]").forEach(function (b) { b.setAttribute("aria-pressed", String(b.getAttribute("data-mode") === store.mode)); });
+    var p = place();
+    $("card").hidden = !p;
+    if (p) { setText("satName", p.name); setText("satAddr", p.addr && p.addr !== p.name ? p.addr : ""); }
+    if (!pos) updateDeclination();
+    compute();
+    renderTiles();
+    lightCard();
+    loadWeather(false);
+    schedule();
+  }
+  function select(id) { store.sel = id; save(); renderAll(); }
+
+  document.querySelectorAll("[data-mode]").forEach(function (b) {
+    b.addEventListener("click", function () { store.mode = b.getAttribute("data-mode"); save(); renderAll(); });
+  });
+  $("zoomIn").addEventListener("click", function () { store.zoom = Math.min(15, store.zoom + 1); save(); renderTiles(); });
+  $("zoomOut").addEventListener("click", function () { store.zoom = Math.max(9, store.zoom - 1); save(); renderTiles(); });
+  var rt;
+  window.addEventListener("resize", function () { clearTimeout(rt); rt = setTimeout(renderTiles, 150); });
+
+  // ---------- Add / edit sheet ----------
+  var editId = null, fColor = SWATCHES[0], fLoc = null;
+  function renderSwatches() {
+    var box = $("swatches");
+    box.textContent = "";
+    $("sheetWrap").style.setProperty("--accent", fColor);
+    $("sheetWrap").style.setProperty("--on-accent", onColor(fColor));
+    var preset = SWATCHES.indexOf(fColor.toUpperCase()) >= 0;
+    SWATCHES.forEach(function (c) {
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "sw";
+      b.style.setProperty("--c", c);
+      b.setAttribute("aria-label", "Color " + c);
+      b.setAttribute("aria-pressed", String(c === fColor.toUpperCase()));
+      b.addEventListener("click", function () { fColor = c; renderSwatches(); });
+      box.appendChild(b);
+    });
+    var lab = document.createElement("label");
+    lab.className = "custom";
+    lab.setAttribute("data-on", String(!preset));
+    if (!preset) lab.style.background = fColor;
+    var inp = document.createElement("input");
+    inp.type = "color"; inp.value = fColor.toLowerCase(); inp.setAttribute("aria-label", "Custom color");
+    inp.addEventListener("input", function () {
+      fColor = inp.value.toUpperCase();
+      lab.style.background = fColor; lab.setAttribute("data-on", "true");
+      $("sheetWrap").style.setProperty("--accent", fColor);
+      $("sheetWrap").style.setProperty("--on-accent", onColor(fColor));
+      box.querySelectorAll(".sw").forEach(function (x) { x.setAttribute("aria-pressed", "false"); });
+    });
+    lab.appendChild(inp);
+    box.appendChild(lab);
+  }
+  function msg(t, bad) { $("fMsg").textContent = t; $("fMsg").className = bad ? "msg bad" : "msg"; }
+  function showPicked() {
+    var box = $("fPicked");
+    box.textContent = "";
+    if (!fLoc) { box.hidden = true; return; }
+    var b = document.createElement("b");
+    b.textContent = fLoc.label || "Chosen location";
+    var t = document.createElement("span");
+    t.textContent = fLoc.lat.toFixed(5) + ", " + fLoc.lon.toFixed(5);
+    box.appendChild(b); box.appendChild(t);
+    box.hidden = false;
+  }
+  function openSheet(id) {
+    editId = id;
+    var p = id ? store.places.filter(function (x) { return x.id === id; })[0] : null;
+    $("sheetTitle").textContent = p ? "Edit place" : "Add a place";
+    $("fName").value = p ? p.name : "";
+    $("fQuery").value = "";
+    $("fResults").textContent = "";
+    fColor = p ? p.color.toUpperCase() : SWATCHES[store.places.length % SWATCHES.length];
+    fLoc = p ? { lat: p.lat, lon: p.lon, alt: p.alt, label: p.addr || p.name } : null;
+    showPicked();
+    $("fDelete").hidden = !p;
+    msg("");
+    renderSwatches();
+    $("sheetWrap").hidden = false;
+    setTimeout(function () { (p ? $("fName") : $("fQuery")).focus(); }, 50);
+  }
+  function closeSheet() { $("sheetWrap").hidden = true; }
+  function parseCoords(text) {
+    if (!/^[\s\d.,°NSEWnsew+-]+$/.test(text)) return null;
+    var nums = text.match(/-?\d+(?:\.\d+)?/g);
+    if (!nums || nums.length !== 2) return null;
+    var lat = parseFloat(nums[0]), lon = parseFloat(nums[1]);
+    if (/S/i.test(text)) lat = -Math.abs(lat);
+    if (/W/i.test(text)) lon = -Math.abs(lon);
+    if (!isFinite(lat) || !isFinite(lon) || Math.abs(lat) > 90 || Math.abs(lon) > 180) return null;
+    return { lat: lat, lon: lon };
+  }
+  function shortLabel(r) {
+    var a = r.address || {}, parts = [];
+    var street = [a.house_number, a.road].filter(Boolean).join(" ");
+    if (street) parts.push(street);
+    var town = a.city || a.town || a.village || a.hamlet || a.suburb || a.county;
+    if (town) parts.push(town);
+    if (a.state) parts.push(a.state);
+    return parts.length ? parts.join(", ") : r.display_name;
+  }
+  function pick(loc, nameGuess) {
+    fLoc = loc;
+    if (!$("fName").value.trim() && nameGuess) $("fName").value = nameGuess.slice(0, 24);
+    $("fResults").textContent = "";
+    showPicked();
+    msg("");
+  }
+  var searching = false;
+  function search() {
+    var q = $("fQuery").value.trim();
+    if (!q || searching) return;
+    var c = parseCoords(q);
+    if (c) { pick({ lat: c.lat, lon: c.lon, alt: null, label: "Pasted coordinates" }, ""); return; }
+    searching = true;
+    $("fSearch").disabled = true;
+    msg("Searching…");
+    var url = "https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&limit=6&q=" + encodeURIComponent(q);
+    if (pos) url += "&viewbox=" + (pos.lon - 1.5) + "," + (pos.lat + 1.5) + "," + (pos.lon + 1.5) + "," + (pos.lat - 1.5);
+    fetch(url, { headers: { "Accept-Language": "en" } }).then(function (r) {
+      if (!r.ok) throw new Error(r.status);
+      return r.json();
+    }).then(function (list) {
+      var box = $("fResults");
+      box.textContent = "";
+      if (!list.length) { msg("No matches. Try adding the city or ZIP code.", true); return; }
+      msg("");
+      list.forEach(function (r) {
+        var b = document.createElement("button");
+        b.type = "button"; b.className = "result"; b.setAttribute("role", "listitem");
+        var title = document.createElement("b");
+        var label = shortLabel(r);
+        title.textContent = r.name || label.split(",")[0];
+        var sub = document.createElement("span");
+        sub.textContent = r.display_name;
+        b.appendChild(title); b.appendChild(sub);
+        b.addEventListener("click", function () {
+          pick({ lat: parseFloat(r.lat), lon: parseFloat(r.lon), alt: null, label: label }, r.name || label.split(",")[0]);
+        });
+        box.appendChild(b);
+      });
+    }).catch(function () {
+      msg("Search isn't reachable right now. Check your connection and try again.", true);
+    }).then(function () { searching = false; $("fSearch").disabled = false; });
+  }
+  $("fSearch").addEventListener("click", search);
+  $("fQuery").addEventListener("keydown", function (e) { if (e.key === "Enter") { e.preventDefault(); search(); } });
+
+  $("fHere").addEventListener("click", function () {
+    if (!secure()) { msg("Open Tracker from its https link to use your location.", true); return; }
+    msg("Getting a precise fix… stay still for a few seconds.");
+    var best = null, done = false;
+    var wid = navigator.geolocation.watchPosition(function (g) {
+      if (!best || g.coords.accuracy < best.coords.accuracy) best = g;
+      if (best.coords.accuracy <= 8) finish();
+      else msg("Getting a precise fix… now about " + feet(best.coords.accuracy) + " ft.");
+    }, function (err) {
+      if (err.code === 1) { done = true; navigator.geolocation.clearWatch(wid); msg("Location is off. Allow it in Settings › Privacy & Security › Location Services.", true); }
+    }, { enableHighAccuracy: true, maximumAge: 0, timeout: 30000 });
+    function finish() {
+      if (done) return;
+      done = true;
+      navigator.geolocation.clearWatch(wid);
+      if (!best) { msg("Couldn't get a fix. Try again near a window or outside.", true); return; }
+      var c = best.coords;
+      pick({ lat: c.latitude, lon: c.longitude, alt: c.altitude, label: "Where you were standing" }, "");
+      msg("Got it, accurate to about " + feet(c.accuracy) + " ft." + (c.accuracy > 60 ? " Going outside gives a better fix." : ""), c.accuracy > 60);
+    }
+    setTimeout(finish, 12000);
+  });
+  $("fSave").addEventListener("click", function () {
+    if (!fLoc) { msg("Search for an address or place, or tap Use where I'm standing.", true); return; }
+    var name = $("fName").value.trim() || "Place " + (store.places.length + 1);
+    var addr = fLoc.label && !/^(Pasted coordinates|Where you were standing|Chosen location)$/.test(fLoc.label) ? fLoc.label : "";
+    if (editId) {
+      store.places.forEach(function (p) {
+        if (p.id === editId) { p.name = name; p.color = fColor; p.lat = fLoc.lat; p.lon = fLoc.lon; p.alt = fLoc.alt == null ? null : fLoc.alt; p.addr = addr; }
+      });
+      delete weather[editId];
+    } else {
+      var id = uid();
+      store.places.push({ id: id, name: name, addr: addr, color: fColor, lat: fLoc.lat, lon: fLoc.lon, alt: fLoc.alt == null ? null : fLoc.alt });
+      store.sel = id;
+    }
+    save();
+    closeSheet();
+    renderAll();
+  });
+  $("fDelete").addEventListener("click", function () {
+    if (!confirm("Delete this place from Tracker?")) return;
+    store.places = store.places.filter(function (p) { return p.id !== editId; });
+    if (store.sel === editId) store.sel = store.places[0] ? store.places[0].id : null;
+    save(); closeSheet(); renderAll();
+  });
+  $("fCancel").addEventListener("click", closeSheet);
+  $("sheetWrap").addEventListener("click", function (e) { if (e.target === $("sheetWrap")) closeSheet(); });
+  $("addBtn").addEventListener("click", function () { openSheet(null); });
+  $("editBtn").addEventListener("click", function () { if (store.sel) openSheet(store.sel); });
+
+  // ---------- Home Screen tip ----------
+  var standalone = window.navigator.standalone === true || (window.matchMedia && matchMedia("(display-mode: standalone)").matches);
+  if (!standalone && !store.tipClosed) $("installTip").hidden = false;
+  $("tipClose").addEventListener("click", function () { store.tipClosed = true; save(); $("installTip").hidden = true; });
+
+  setInterval(updateStatus, 4000);
+  setInterval(lightCard, 30000);
+  setInterval(function () { loadWeather(false); }, 600000);
+  renderAll();
+})();
+</script>
+</body>
+</html>
